@@ -6,6 +6,8 @@ import { useAppStore } from '@/stores/app'
 
 const store = useAppStore()
 
+const appVersion = __APP_VERSION__
+
 const password = ref('')
 const confirm = ref('')
 const sampleData = ref(false)
@@ -160,7 +162,7 @@ async function submit(): Promise<void> {
       </div>
 
       <p class="mt-6 text-center text-[11px] tracking-wide text-slate-600">
-        Rack42 · Tauri 2 · 数据仅存于本机
+        Rack42 v{{ appVersion }} · Tauri 2 · 数据仅存于本机
       </p>
     </div>
   </div>

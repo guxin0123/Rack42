@@ -38,6 +38,8 @@ import { useThemeStore } from '@/stores/theme'
 const store = useAppStore()
 const theme = useThemeStore()
 
+const appVersion = __APP_VERSION__
+
 const themeOptions = [
   { value: 'dark', label: '深色', description: '低光环境', icon: Moon },
   { value: 'light', label: '浅色', description: '明亮清晰', icon: Sun },
@@ -720,7 +722,7 @@ async function exportData(): Promise<void> {
           <Github class="h-3.5 w-3.5" />
           github.com/guxin0123/Rack42
         </span>
-        <span class="text-[10px] text-slate-600">v1.1.0 · MIT</span>
+        <span class="text-[10px] text-slate-600">v{{ appVersion }} · MIT</span>
       </div>
     </section>
 
